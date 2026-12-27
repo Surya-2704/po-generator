@@ -1,0 +1,4 @@
+streamlit[pdf]
+google-genai
+reportlab
+pandas
